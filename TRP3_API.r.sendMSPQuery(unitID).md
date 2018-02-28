@@ -1,7 +1,3 @@
-/*
-Title: TRP3_API.r.sendMSPQuery(unitID)
-*/
-
 Send a [Mary Sue Protocol][MSP] request to a target. If the target is available, it will respond with updates for its MSP profile.
 
 ~~~Lua
