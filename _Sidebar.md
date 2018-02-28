@@ -11,3 +11,4 @@
   - [Total RP Peer to Peer Model](https://github.com/Ellypse/Total-RP-3/wiki/Total-RP-Peer-to-Peer-Model)
   - [Roleplay Broadcast Protocol](https://github.com/Ellypse/Total-RP-3/wiki/Roleplay-Broadcast-Protocol)
   - [Mary Sue Protocol](https://github.com/Ellypse/Total-RP-3/wiki/Mary-Sue-Protocol)
+- [[API Documentation|Total RP 3's API documentation]]
