@@ -2,7 +2,9 @@ Please find the answers to the questions we get asked frequently below.
 
 ## The map scanning function doesn't work
 
-Make sure you have joined the `xtensionxtooltip2` channel by going into the Social menu (default keybinding is `O`), in the Chat tab and check that the channel is listed here. If it isn't there is an issue with your configuration. The game has a limit of 10 chat channels, if you already have 10 channels active, Total RP 3 cannot join `xtensionxtooltip2` and the map feature cannot be used. 
+Make sure you have joined the `xtensionxtooltip2` channel by going into the Social menu (default keybinding is `O`), in the Chat tab and check that the channel is listed here. If it isn't there is an issue with your configuration. The game has a limit of 10 chat channels, if you already have 10 channels active, Total RP 3 cannot join `xtensionxtooltip2` and the map feature cannot be used.
+
+_Note: It is also possible that nobody with Total RP 3 is currently in the zone you are scanning. This is especially true on RP servers with low activity, or on non-RP servers._
 
 ## Will you bring back the creation system (items, documents, quests) from Total RP 2?
 
