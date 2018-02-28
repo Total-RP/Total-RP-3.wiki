@@ -1,6 +1,6 @@
 If you are having issues with Total RP 3, there are a couple of steps you can try to troubleshoot your issue.
 
-First, check that your issue is not an already known issue that is currently being worked on by looking at the [currently opened tickets for Total RP 3 on CurseForge](https://wow.curseforge.com/projects/total-rp-3/issues).
+First, check that your issue is not an already known issue that is currently being worked on by looking at the [currently opened tickets for Total RP 3][ticket].
 
 ## People can't see my profile and I can't see theirs
 
