@@ -10,7 +10,7 @@ TRP3_API.r.sendMSPQuery(unitID);
 
 ## Required modules
 
-* [Mary Sue Protocol][MSP]
+* [[Mary Sue Protocol]]
 
 ## Example
 
@@ -22,8 +22,4 @@ TRP3_API.r.sendMSPQuery("Telkostrasz-KirinTor");
 
 ## See also
 
-[TRP3_API.r.sendQuery(unitID)][sendQuery]
-
-[sendQuery]: trp3_api_r_sendquery
-
-[MSP]: %base_url%/documentation/technical_design/mary_sue_protocol
+[[TRP3_API.r.sendQuery(unitID)]]
