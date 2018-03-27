@@ -48,7 +48,7 @@ Vous pouvez aussi utiliser un outil tiers qui exécutera les commandes pour vous
 
 ### Sur Mac
 
-Premièrement, déplacez votre dossier `WTF\Account` depuis votre dossier World of Warcraft vers votre dossier Dropbox. Désormais, Dropbox synchronisera tout ce qui se trouve dans ce dossier, et gardera des versions dès que quelque chose change.
+Premièrement, déplacez votre dossier `WTF/Account` depuis votre dossier World of Warcraft vers votre dossier Dropbox. Désormais, Dropbox synchronisera tout ce qui se trouve dans ce dossier, et gardera des versions dès que quelque chose change.
 
 ![Déplacez votre dossier Account dans votre dossier Dropbox](https://totalrp3.info/documentation/how_to/dropbox_copy_mac.png)
 
@@ -60,7 +60,7 @@ Pour créer un lien symbolique sur Mac OS X, vous pouvez utiliser le terminal de
 
 Ou vous pouvez télécharger cette très bonne application **gratuite** appelée Symlinker, qui effectue la même tâche avec une interface graphique sympathique, disponible sur [MacUpdate][Symlinker]. Premièrement, sélectionnez le dossier `Account` que vous avez copié dans votre dossier Dropbox, puis pour la cible sélectionnez votre dossier `World of Warcraft/WTF` et nommez le lien `Account`.
 
-![Symlinker](symlinker.png)
+![Symlinker](https://totalrp3.info/documentation/how_tosymlinker.png)
 
 Quelle que soit la solution que vous choisissez, vous devriez parvenir à avoir un lien symbolique dans votre dossier `World of Warcraft/WTF` qui référence le dossier `Account` dans le dossier Dropbox.
 
