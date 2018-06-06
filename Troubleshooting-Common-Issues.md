@@ -2,6 +2,10 @@ If you are having issues with Total RP 3, there are a couple of steps you can tr
 
 First, check that your issue is not an already known issue that is currently being worked on by looking at the [currently opened tickets for Total RP 3][ticket].
 
+## Before anything else
+
+**If you have recently updated the add-on**, please know that **you have to restart the game completely**, as in **quit** the application and restart it, in order for the game client to load new files that might have been added in the add-on. **Using `/reload` to reload your UI or going back to the character selection screen or login screen is not enough.**
+
 ## People can't see my profile and I can't see theirs
 
 First, know that RP add-ons cannot communicate with players from other servers (unless they are hard-linked, same Auction House). Try to check with players from your server. If your server is not an official RP server, chances are not many people, if any, are running an RP add-on. Try popular RP servers, like Wyrmrest Accord or Moon Guard in the US or Argent Dawn in the EU.
