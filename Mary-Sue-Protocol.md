@@ -14,7 +14,7 @@ The Mary Sue Protocol built-in module for Total RP 3 contains the implementation
 * `DE` : Description written in the "About" page. When using the template 3 or if the option "Use template 3 only" is enabled, only the "Physical description" part will be used. 
 * `FC` : Character status. Either `2` for in character or `1` for out of character.
 * `FR` : Roleplaying style. Can be either `Beginner roleplayer`, `Experienced roleplayer` or `Volunteer roleplayer`.
-* `GC` : Game, Class. Non-localised version of the character (real) class. (`Hunter`, `Warriror`) **Non editable**
+* `GC` : Game, Class. Non-localised version of the character (real) class. (`Hunter`, `Warrior`) **Non editable**
 * `GF` : Game, Faction. Non-localised version of the character faction. (`Horde`, `Alliance`) **Non editable**
 * `GR` : Game, Race. Non-localised version of the character (real) race. (`Dwarf`, `Troll`) **Non editable**
 * `GS` : Game, Sex. `1` neuter, `2` male, `3` female. **Non editable**
