@@ -6,7 +6,7 @@ Welcome to the Total RP 3 help section!
   - [[Frequently Asked Questions]]
   - [[Troubleshooting Common Issues]]
   - [[About Private Servers]]
-  - [[Harassment And Doxing]]
+  - [[Reporting RP profiles that infringe on Blizzard's Terms of Service]]
   - [Importing profiles into Total RP 3](https://github.com/Ellypse/Total-RP-3/wiki/How-to-import-your-existing-RP-profiles-from-another-add-on)
 - [[How to backup and synchronize your add-ons settings using a cloud service]]
 - [[Chat formatting in Total RP 3]]
