@@ -2,7 +2,7 @@
   - [Frequently Asked Questions](https://github.com/Ellypse/Total-RP-3/wiki/Frequently-Asked-Questions)
   - [Troubleshooting Common Issues](https://github.com/Ellypse/Total-RP-3/wiki/Troubleshooting-Common-Issues)
   - [About Private Servers](https://github.com/Ellypse/Total-RP-3/wiki/About-Private-Servers)
-  - [Harassment And Doxing](https://github.com/Ellypse/Total-RP-3/wiki/Harassment-And-Doxing)
+  - [Reporting profiles](https://github.com/Ellypse/Total-RP-3/wiki/Reporting-RP-profiles-that-infringe-on-Blizzard's-Terms-of-Service)
   - [Importing profiles into Total RP 3](https://github.com/Ellypse/Total-RP-3/wiki/How-to-import-your-existing-RP-profiles-from-another-add-on)
 - [Interesting Links](https://github.com/Ellypse/Total-RP-3/wiki/Interesting-Links)
 - [Chat formatting in Total RP 3](https://github.com/Ellypse/Total-RP-3/wiki/Chat-formatting-in-Total-RP-3)
