@@ -10,7 +10,7 @@ Since this is still fairly new even to Blizzard, you might get an answer from th
 
 Yes. For higher efficiency, your Blizzard (Battle.net) friends are using a different method that allows data compression, higher bandwidth and is necessary for having cross-server and cross-faction communication, but at the cost of using logged messages. **This means Blizzard's consumer support will NOT be able to see the content of RP profiles of your Battle.net friends.** Choose your friends wisely.
 
-Also please know that **this reporting feature is not intended to report RP profiles that you deem of poor quality**. Wasting Blizzard's consumer support time will not be well received and using this feature for griefing will like backfire. This feature is intended for reporting content that goes against Blizzard's [Code of Conduct](https://us.battle.net/support/en/article/42673) such as (but not limited to) harassment, doxxing, threats, hate speech, obscene language.
+Also please know that **this reporting feature is not intended to report RP profiles that you deem of poor quality**. Wasting Blizzard's consumer support time will not be well received and using this feature for griefing will likely backfire. This feature is intended for reporting content that goes against Blizzard's [Code of Conduct](https://us.battle.net/support/en/article/42673) such as (but not limited to) harassment, doxxing, threats, hate speech, obscene language.
 
 ## I am Blizzard consumer support employee and only learning about all this now. What should I do?
 
