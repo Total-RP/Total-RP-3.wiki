@@ -6,7 +6,7 @@ Additionally, keeping up-to-date information stored on a cloud storage allows yo
 
 ## First, what should you backup
 
-You do not have to backup your entire World of Warcraft folder. The game files are heavy and can be re-downloaded easily. The folder that interests us the most is the **WTF** folder (for *Warcraft Text Files*). It is in this folder that is stored your add-ons data, [including Total RP 3's][saved_variables].
+You do not have to backup your entire World of Warcraft folder. The game files are heavy and can be re-downloaded easily. The folder that interests us the most is the **WTF** folder (for *Warcraft Text Files*). To access this folder, see [[Where is my information stored?|Saved Variables]].
 
 ![WTF folder organization](https://totalrp3.info/documentation/how_to/wtf_folder.png)
 
@@ -32,12 +32,12 @@ First, move your `WTF\Account` folder from your World of Warcraft folder into yo
 
 ![Move your Account folder into your Dropbox folder](https://totalrp3.info/documentation/how_to/dropbox_copy_windows.jpg)
 
-Now, we will create a **link** to that folder. Since **Windows Vista**, a terminal command can be used to create links to a specific folder. They look like simple shortcuts files, except the system doesn't treat it as a shortcut file: it goes into the shortcut. It's like tunnels in your file system. World of Warcraft understand symbolic links and will *follow* symbolic links and load their content. 
+Now, we will create a **link** to that folder. Since **Windows Vista**, a terminal command can be used to create links to a specific folder. They look like simple shortcuts files, except the system doesn't treat it as a shortcut file: it goes into the shortcut. It's like tunnels in your file system. World of Warcraft understand symbolic links and will *follow* symbolic links and load their content.
 
 To create a symbolic link on Windows, open the Windows command line by typing `Windows+R` and typing `cmd`, then pressing Enter. Then, use the `mklink` command to create a link inside your `World of Warcraft\WTF` folder for your `Account` folder in Dropbox. Here's an example of the command, change the path to the folders accordingly to your installation.
 
 	mklink /J "S:\World of Warcraft\WTF\Account" "C:\Users\Ellypse\Dropbox\Account"
-	
+
 A special shortcut will be created in your `World of Warcraft\WTF` folder. The game will follow this link, and will read and save add-ons data inside the Dropbox folder.
 
 ![The link will be created in your WTF folder](https://totalrp3.info/documentation/how_to/wow_symlink_windows.jpg)
@@ -52,11 +52,11 @@ First, we will move the `WTF/Account` folder into the Dropbox folder. From now o
 
 ![Move your Account folder into your Dropbox folder](https://totalrp3.info/documentation/how_to/dropbox_copy_mac.png)
 
-Now, we will create a **symbolic link** to that folder. Mac OS X, like any Unix system, has a feature called **symbolic links**. They look like simple shortcuts files, except the system doesn't treat it as a shortcut file: it goes into the shortcut. It's like tunnels in your file system. World of Warcraft understand symbolic links and will *follow* symbolic links and load their content. 
+Now, we will create a **symbolic link** to that folder. Mac OS X, like any Unix system, has a feature called **symbolic links**. They look like simple shortcuts files, except the system doesn't treat it as a shortcut file: it goes into the shortcut. It's like tunnels in your file system. World of Warcraft understand symbolic links and will *follow* symbolic links and load their content.
 
-To create a symbolic link on Mac OS X, you can be geeky and use this Terminal command (assuming you've installed World of Warcraft in your Applications folder and your Dropbox folder is located into your Home folder): 
+To create a symbolic link on Mac OS X, you can be geeky and use this Terminal command (assuming you've installed World of Warcraft in your Applications folder and your Dropbox folder is located into your Home folder):
 
-	ln -s ~/Dropbox/Account /Applications/World\ of\ Warcraft/WTF/Account  
+	ln -s ~/Dropbox/Account /Applications/World\ of\ Warcraft/WTF/Account
 
 Or you can download this great **free** app named Symlinker, that does the exact same thing but offers a nice graphical interface, available on [MacUpdate][Symlinker]. First select the `Account` folder that you copied in your Dropbox folder, then for the target go to your `World of Warcraft/WTF` folder and name the link `Account`.
 ![Symlinker](symlinker.png)
@@ -82,7 +82,5 @@ You will be presented with the versions Dropbox has been keeping. Using the size
 [Google Drive]: http://www.google.com/drive/
 [One Drive]: https://onedrive.live.com/
 [iCloud]: http://icloud.com
-
-[saved_variables]: /wiki/how_to/saved_variables
 
 [Symlinker]: http://www.macupdate.com/app/mac/41493/symlinker

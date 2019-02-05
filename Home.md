@@ -8,6 +8,7 @@ Welcome to the Total RP 3 help section!
   - [[About Private Servers]]
   - [[Reporting RP profiles that infringe on Blizzard's Terms of Service]]
   - [Importing profiles into Total RP 3](https://github.com/Ellypse/Total-RP-3/wiki/How-to-import-your-existing-RP-profiles-from-another-add-on)
+  - [[Where is my information stored?|Saved Variables]]
 - [[How to backup and synchronize your add-ons settings using a cloud service]]
 - [[Chat formatting in Total RP 3]]
 - Technical Design
