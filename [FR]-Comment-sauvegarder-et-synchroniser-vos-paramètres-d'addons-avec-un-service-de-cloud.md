@@ -6,7 +6,7 @@ De plus, conserver ces informations à jour stockées sur un cloud vous permet d
 
 ## Premièrement, ce que vous devriez sauvegarder
 
-Vous n'avez pas besoin de sauvegarder votre dossier World of Warcraft au complet. Les fichiers du jeu sont lourds et peuvent être retéléchargés facilement. Le dossier qui nous intéresse le plus est le dossier **WTF** (pour *Warcraft Text Files*). C'est dans ce dossier que sont conservées vos données d'addons, y compris celles de Total RP 3.
+Vous n'avez pas besoin de sauvegarder votre dossier World of Warcraft au complet. Les fichiers du jeu sont lourds et peuvent être retéléchargés facilement. Le dossier qui nous intéresse le plus est le dossier **WTF** (pour *Warcraft Text Files*) situé dans le dossier **\_retail\_**. C'est dans ce dossier que sont conservées vos données d'addons, y compris celles de Total RP 3.
 
 ![L'organisation du dossier WTF](https://totalrp3.info/documentation/how_to/wtf_folder.png)
 
