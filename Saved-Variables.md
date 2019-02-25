@@ -25,6 +25,6 @@ Your World of Warcraft folder will open. You can then navigate into the **\_reta
 
 ![Access the SavedVariables folder](https://totalrp3.info/documentation/how_to/mac_saved_variables.png)
 
-Your profiles, settings and anything that needs to be saved are stored in the `totalRP3.lua` file. The data from others, their profiles, their companions, are stored in the `totalRP3_Data.lua` file. And data for [Total RP 3: Storyline](/wiki/modules/storyline) are stored in the `totalRP3_Storyline.lua` file.
+Your profiles, settings and anything that needs to be saved are stored in the `totalRP3.lua` file. The data from others, their profiles, their companions, are stored in the `totalRP3_Data.lua` file.
 
 **The .bak files are internal backups periodically created by the game. They can contain information months old and should be ignored.**
