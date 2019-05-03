@@ -8,13 +8,7 @@ Here's what the Code of Conduct says about Communications:
 
 > Note: For reporting doxxing (sharing your private information) you can use this support article specifically https://battle.net/support/help/product/wow/197/1292/solution.
 
-If you can target them, you can use the new report button on Total RP 3's target bar (version 1.5.0 and higher) to submit a report in game. A standard reporting window will open with prefilled information about the add-on used by the player and the last time you received their data.
-
-![The target frame report button](https://totalrp3.info/documentation/changelogs/1_5_0_report_target_button.png)
-
-![Prefilled message when reporting a player](https://totalrp3.info/documentation/changelogs/1_5_0_report_window.PNG)
-
-If you cannot target them (like if you are reading their profile after you met them), you can open a support ticket with Blizzard here https://battle.net/support/help/product/wow/197/1501/solution. It always helps the people that will deal with your ticket if you have a specific date and time for when you saw this profile. In Total RP 3, you can look at the last time you have seen a profile in the Directory, in the tooltip that appears when you place your cursor over the line of the profile.
+You can open a support ticket with Blizzard here https://battle.net/support/help/product/wow/197/1501/solution. It always helps the people that will deal with your ticket if you have a specific date and time for when you saw this profile. In Total RP 3, you can look at the last time you have seen a profile in the Directory, in the tooltip that appears when you place your cursor over the line of the profile. Clicking on the "Report profile" buttons on the profile view or the target frame (while targeting the character to report) will also indicate that time in the window that appears.
 
 Since this is still fairly new even to Blizzard, you might get an answer from their support that says they do not have access to add-on data: **this is an erroneous answer and is no longer the case**, you can [link them this web page](https://github.com/Ellypse/Total-RP-3/wiki/Reporting-RP-profiles-that-infringe-on-Blizzard's-Terms-of-Service#i-am-a-blizzard-consumer-support-employee-and-only-learning-about-all-this-now-what-should-i-do) in your answer.
 
