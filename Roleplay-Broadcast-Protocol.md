@@ -8,7 +8,7 @@ It's willingly simple and limited. It should be used only to query very small am
 
 RBP sends broadcast requests and receive (or not) peer-to-peer responses.
 
-![Broadcast schema](https://totalrp3.info/documentation/technical_design/RPB.png)
+![Broadcast schema](images/RPB.png)
 
 # How it works
 

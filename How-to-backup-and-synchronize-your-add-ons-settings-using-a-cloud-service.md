@@ -8,7 +8,7 @@ Additionally, keeping up-to-date information stored on a cloud storage allows yo
 
 You do not have to backup your entire World of Warcraft folder. The game files are heavy and can be re-downloaded easily. The folder that interests us the most is the **WTF** folder (for *Warcraft Text Files*). To access this folder, see [[Where is my information stored?|Saved Variables]].
 
-![WTF folder organization](https://totalrp3.info/documentation/how_to/wtf_folder.png)
+![WTF folder organization](images/wtf_folder.png)
 
 The first file, `Config.wtf` contains the settings (graphics, audio, and other stuff). You can back up that file, but if you plan on syncing your data across multiple computers, syncing the `Config.wtf` file could cause issues as you might want different graphical settings on each computer.
 
@@ -18,7 +18,7 @@ Total RP 3 files start with `totalRP3_`. These are the files that contain your d
 
 Add-ons that save your data at the character level have their `.lua` files located under each server folder, which contains a folder for each one of your character. In those folders, you will find the same organization as the account folder, with a `SavedVariables` folder containing `.lua` and `.lua.bak` files.
 
-![SavedVariables at the character level](https://totalrp3.info/documentation/how_to/wtf_character_folder.png)
+![SavedVariables at the character level](images/wtf_character_folder.png)
 
 ## How to sync with a cloud storage
 
@@ -30,17 +30,17 @@ For this part, we will use Dropbox as an example, but any cloud storage that off
 
 First, move your `WTF\Account` folder from your World of Warcraft folder into your Dropbox folder.
 
-![Move your Account folder into your Dropbox folder](https://totalrp3.info/documentation/how_to/dropbox_copy_windows.jpg)
+![Move your Account folder into your Dropbox folder](images/dropbox_copy_windows.jpg)
 
 Now, we will create a **link** to that folder. Since **Windows Vista**, a terminal command can be used to create links to a specific folder. They look like simple shortcuts files, except the system doesn't treat it as a shortcut file: it goes into the shortcut. It's like tunnels in your file system. World of Warcraft understand symbolic links and will *follow* symbolic links and load their content.
 
 To create a symbolic link on Windows, open the Windows command line by typing `Windows+R` and typing `cmd`, then pressing Enter. Then, use the `mklink` command to create a link inside your `World of Warcraft\WTF` folder for your `Account` folder in Dropbox. Here's an example of the command, change the path to the folders accordingly to your installation.
 
-	mklink /J "S:\World of Warcraft\WTF\Account" "C:\Users\Ellypse\Dropbox\Account"
+	mklink /J "S:\World of Warcraft\_retail_\WTF\Account" "C:\Users\Ellypse\Dropbox\Account"
 
 A special shortcut will be created in your `World of Warcraft\WTF` folder. The game will follow this link, and will read and save add-ons data inside the Dropbox folder.
 
-![The link will be created in your WTF folder](https://totalrp3.info/documentation/how_to/wow_symlink_windows.jpg)
+![The link will be created in your WTF folder](images/wow_symlink_windows.jpg)
 
 #### Using a third party tool
 
@@ -50,19 +50,21 @@ You can also use a third party tool that will execute the commands for you, like
 
 First, we will move the `WTF/Account` folder into the Dropbox folder. From now on, Dropbox will synchronize everything that's located in this folder, and keep versions when something is changed.
 
-![Move your Account folder into your Dropbox folder](https://totalrp3.info/documentation/how_to/dropbox_copy_mac.png)
+![Move your Account folder into your Dropbox folder](images/dropbox_copy_mac.png)
 
 Now, we will create a **symbolic link** to that folder. Mac OS X, like any Unix system, has a feature called **symbolic links**. They look like simple shortcuts files, except the system doesn't treat it as a shortcut file: it goes into the shortcut. It's like tunnels in your file system. World of Warcraft understand symbolic links and will *follow* symbolic links and load their content.
 
 To create a symbolic link on Mac OS X, you can be geeky and use this Terminal command (assuming you've installed World of Warcraft in your Applications folder and your Dropbox folder is located into your Home folder):
 
-	ln -s ~/Dropbox/Account /Applications/World\ of\ Warcraft/WTF/Account
+	ln -s ~/Dropbox/Account /Applications/World\ of\ Warcraft/_retail_/WTF/Account
 
-Or you can download this great **free** app named Symlinker, that does the exact same thing but offers a nice graphical interface, available on [MacUpdate][Symlinker]. First select the `Account` folder that you copied in your Dropbox folder, then for the target go to your `World of Warcraft/WTF` folder and name the link `Account`.
-![Symlinker](symlinker.png)
+Or you can download this great free app named Symlinker, that does the exact same thing but offers a nice graphical interface, available on [MacUpdate][Symlinker].  First select the `Account` folder that you copied in your Dropbox folder, then for the target go to your `World of Warcraft/WTF` folder and name the link `Account`.
+![Symlinker](images/symlinker.png)
+
+If you prefer to install apps from the Mac App Store, a paid alternative is [Symbolic Linker](https://itunes.apple.com/fr/app/symbolic-linker/id1435106536?mt=12), with an easy drag and drop interface.
 
 Whatever solution you choose, you should end up with a symbolic link in your World of Warcraft that references the folder in Dropbox folder.
-![The symbolic link in your World of Warcraft/WTF folder](https://totalrp3.info/documentation/how_to/wow_symlink_mac.png)
+![The symbolic link in your World of Warcraft/WTF folder](images/wow_symlink_mac.png)
 
 Your saved variables files are changed only once each session: when you leave World of Warcraft (this is why nothing is saved when the game crashes). This means Dropbox' sync system should play nicely with your files (unlike some apps where settings are saved on the go, and when Dropbox can't catch up with the changes it creates conflicts).
 
@@ -72,11 +74,11 @@ If you want to sync your files between multiple computers, you just need to inst
 
 If you are using Dropbox, you can access its versioning system to see changes on your file and restore them to a previous state. Go to the website and look for the file that contains the add-on data that you've lost. Right-click on the file and choose the **Previous versions** option.
 
-![Previous versions option](https://totalrp3.info/documentation/how_to/dropbox_previous_versions.png)
+![Previous versions option](images/dropbox_previous_versions.png)
 
 You will be presented with the versions Dropbox has been keeping. Using the size indicated on the right of each row, you can quickly spot where you've lost a large amount of data. Select the file you want to restore and click on the Restore button. Dropbox will restore the file internally and it will be synced back to your computer by the Dropbox client.
 
-![Restore versions of a file using Dropbox version history](https://totalrp3.info/documentation/how_to/dropbox_restore_version.png)
+![Restore versions of a file using Dropbox version history](images/dropbox_restore_version.png)
 
 [Dropbox]: http://www.dropbox.com
 [Google Drive]: http://www.google.com/drive/

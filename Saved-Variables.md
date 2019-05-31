@@ -7,23 +7,23 @@ Add-ons for World of Warcraft can only store information in a specific folder, t
 
 The easiest way to access your World of Warcraft folder, no matter where the game was installed, is to use the option menu on the Battle.net launcher and choose the option “Show in Explorer”.
 
-![Show World of Warcraft’s folder in the Explorer](https://totalrp3.info/documentation/how_to/windows_access_wow_folder.png)
+![Show World of Warcraft’s folder in the Explorer](images/windows_access_wow_folder.png)
 
 An Explorer window will open with the World of Warcraft folder selected. Navigate into this folder, then into the **\_retail_** folder, and then the **WTF** folder. Your Total RP 3 data are contained inside the **SavedVariables** folder, accessible via `WTF\Account\**YOUR_ACCOUNT_NAME**\SavedVariables`.
 
 Your profiles, settings and anything that needs to be saved are stored in the `totalRP3.lua` file. The data from others, their profiles, their companions, are stored in the `totalRP3_Data.lua` file.
 
-![WTF folder organization](https://totalrp3.info/documentation/how_to/wtf_folder.png)
+![WTF folder organization](images/wtf_folder.png)
 
 ## <a name="mac"></a>Access your Total RP 3 files on macOS
 
 The easiest way to access your World of Warcraft folder, no matter where the game was installed, is to use the option menu on the Battle.net launcher and choose the option “Reveal in Finder”
 
-![Reveal World of Warcraft’s folder in the Finder](https://totalrp3.info/documentation/how_to/mac_access_wow_folder.png)
+![Reveal World of Warcraft’s folder in the Finder](images/mac_access_wow_folder.png)
 
 Your World of Warcraft folder will open. You can then navigate into the **\_retail_** folder, and then the **WTF** folder. Your Total RP 3 data are contained inside the **SavedVariables** folder, accessible via `WTF/Account/**YOUR_ACCOUNT_NAME**/SavedVariables`
 
-![Access the SavedVariables folder](https://totalrp3.info/documentation/how_to/mac_saved_variables.png)
+![Access the SavedVariables folder](images/mac_saved_variables.png)
 
 Your profiles, settings and anything that needs to be saved are stored in the `totalRP3.lua` file. The data from others, their profiles, their companions, are stored in the `totalRP3_Data.lua` file.
 

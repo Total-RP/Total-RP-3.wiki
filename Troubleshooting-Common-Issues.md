@@ -20,7 +20,6 @@ Try to disable your other add-ons. You likely have an add-on that replaces parts
 
 ## Playing on a private server?
 
-Check out this page [About Private Servers][private servers].
+Check out this page [[About Private Servers]].
 
-[ticket]: https://github.com/Ellypse/Total-RP-3/issues
-[private servers]: https://github.com/Ellypse/Total-RP-3/wiki/About-Private-Servers
+[ticket]: https://github.com/Total-RP/Total-RP-3/issues

@@ -8,11 +8,11 @@ Using the Curse Client requires a free Curse account (you can register [here][cu
 
 Once authenticated, the Client will scan for existing add-ons on your installation. If it finds updates, they will be indicated by an update button. All you have to do is click this button to update the add-on.
 
-![Click on an update button to update the addon](https://totalrp3.info/documentation/how_to/client.png)
+![Click on an update button to update the addon](images/client.png)
 
 Once the Curse Client is installed, you can use it to install new add-ons for you, either by browsing the built in repository of add-ons.
 
-![Search for Total RP 3 to install it via the Curse Client](https://totalrp3.info/documentation/how_to/client_search.png)
+![Search for Total RP 3 to install it via the Curse Client](images/client_search.png)
 
 Or by clicking the "Install via Curse Client" button while browsing on Curse website ([click here to install Total RP 3 using Curse Client][client trp3]).
 
@@ -52,9 +52,9 @@ You may have to check the option "Load Out of Date Addons" if a patch for World 
 [curse trp3]: http://curse.totalrp3.info
 [client trp3]: curse://www.curse.com/addons/wow/total-rp-3/download-client
 
-[trp3_client_button]: https://totalrp3.info/documentation/how_to/totalrp3_install_client.png
-[trp3_download_button]: https://totalrp3.info/documentation/how_to/totalrp3_install_download_button.png
-[trp3_folder]: https://totalrp3.info/documentation/how_to/totalrp3_folder.png
-[trp3_move_folder]: https://totalrp3.info/documentation/how_to/totalrp3_move_folder.png
-[addons_list]: https://totalrp3.info/documentation/how_to/addons_list.png
-[addons_button]: https://totalrp3.info/documentation/how_to/addons_button.png
+[trp3_client_button]: images/totalrp3_install_client.png
+[trp3_download_button]: images/totalrp3_install_download_button.png
+[trp3_folder]: images/totalrp3_folder.png
+[trp3_move_folder]: images/totalrp3_move_folder.png
+[addons_list]: images/addons_list.png
+[addons_button]: images/addons_button.png
