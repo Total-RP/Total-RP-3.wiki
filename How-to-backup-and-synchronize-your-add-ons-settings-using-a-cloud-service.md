@@ -8,7 +8,7 @@ Additionally, keeping up-to-date information stored on a cloud storage allows yo
 
 You do not have to backup your entire World of Warcraft folder. The game files are heavy and can be re-downloaded easily. The folder that interests us the most is the **WTF** folder (for *Warcraft Text Files*). To access this folder, see [[Where is my information stored?|Saved Variables]].
 
-![WTF folder organization](images/wtf_folder.png)
+[[images/wtf_folder.png]]
 
 The first file, `Config.wtf` contains the settings (graphics, audio, and other stuff). You can back up that file, but if you plan on syncing your data across multiple computers, syncing the `Config.wtf` file could cause issues as you might want different graphical settings on each computer.
 
