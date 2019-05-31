@@ -8,7 +8,7 @@ De plus, conserver ces informations à jour stockées sur un cloud vous permet d
 
 Vous n'avez pas besoin de sauvegarder votre dossier World of Warcraft au complet. Les fichiers du jeu sont lourds et peuvent être retéléchargés facilement. Le dossier qui nous intéresse le plus est le dossier **WTF** (pour *Warcraft Text Files*) situé dans le dossier **\_retail\_**. C'est dans ce dossier que sont conservées vos données d'addons, y compris celles de Total RP 3.
 
-![L'organisation du dossier WTF](images/wtf_folder.png)
+[[Images/wtf_folder.png]]
 
 Le premier fichier, `Config.wtf` contient les paramètres (graphiques, audio, et autres). Vous pouvez sauvegarder ce fichier, mais si vous avez l'intention de synchroniser vos données sur plusieurs ordinateurs, synchroniser le fichier `Config.wtf` pourrait causer des problèmes car vous risquez d'utiliser des paramètres graphiques différents pour chaque ordinateur.
 
@@ -18,7 +18,7 @@ Les fichiers de Total RP 3 commencent par `totalRP3_`. Ce sont les fichiers cont
 
 Les addons qui sauvegardent vos données au niveau du personnage créent leurs fichiers `.lua` dans un dossier par personnage, situés dans les dossiers correspondant aux serveurs. Dans ces dossiers, vous trouverez la même organisation que dans le dossier de compte, avec un dossier `SavedVariables` contenant des fichiers `.lua` et `.lua.bak`.
 
-![SavedVariables au niveau du personnage](images/wtf_character_folder.png)
+[[Images/wtf_character_folder.png]]
 
 ## Comment synchroniser avec un service de cloud
 
@@ -30,7 +30,7 @@ Pour cette partie, nous utiliserons Dropbox comme exemple, mais n'importe quel s
 
 Premièrement, déplacez votre dossier `WTF\Account` depuis votre dossier World of Warcraft vers votre dossier Dropbox.
 
-![Déplacez votre dossier Account dans votre dossier Dropbox](images/dropbox_copy_windows.jpg)
+[[Images/dropbox_copy_windows.jpg]]
 
 Nous allons maintenant créer un **lien** vers ce dossier. Depuis **Windows Vista**, une ligne de commande peut être utilisée pour créer des liens vers un dossier spécifique. Ils ressemblent à des simples raccourcis, si ce n'est que le système ne les traite pas comme tels : il rentre dans le raccourci. Ceci fonctionne comme des tunnels dans votre système de fichiers. World of Warcraft comprend les liens symboliques et *suit* les liens symboliques pour charger leur contenu.
 
@@ -40,7 +40,7 @@ Pour créer un lien symbolique sur Windows, ouvrez le terminal de commandes de W
 
 Un raccourci spécial sera créé dans votre dossier `World of Warcraft\WTF`. Le jeu suivra ce lien, lira et sauvegardera vos données d'addons directement dans le dossier Dropbox.
 
-![Le lien sera créé dans le dossier WTF](images/wow_symlink_windows.jpg)
+[[Images/wow_symlink_windows.jpg]]
 
 #### Avec un outil tiers
 
@@ -50,7 +50,7 @@ Vous pouvez aussi utiliser un outil tiers qui exécutera les commandes pour vous
 
 Premièrement, déplacez votre dossier `WTF/Account` depuis votre dossier World of Warcraft vers votre dossier Dropbox. Désormais, Dropbox synchronisera tout ce qui se trouve dans ce dossier, et gardera des versions dès que quelque chose change.
 
-![Déplacez votre dossier Account dans votre dossier Dropbox](images/dropbox_copy_mac.png)
+[[Images/dropbox_copy_mac.png]]
 
 Nous allons maintenant créer un **lien symbolique** vers ce dossier. Mac OS X, comme tout système Unix, possède une fonctionnalité appelée **liens symboliques**. Ils ressemblent à des simples raccourcis, si ce n'est que le système ne les traite pas comme tels : il rentre dans le raccourci. Ceci fonctionne comme des tunnels dans votre système de fichiers. World of Warcraft comprend les liens symboliques et *suit* les liens symboliques pour charger leur contenu.
 
@@ -60,11 +60,11 @@ Pour créer un lien symbolique sur Mac OS X, vous pouvez utiliser le terminal de
 
 Ou vous pouvez télécharger cette très bonne application **gratuite** appelée Symlinker, qui effectue la même tâche avec une interface graphique sympathique, disponible sur [MacUpdate][Symlinker]. Premièrement, sélectionnez le dossier `Account` que vous avez copié dans votre dossier Dropbox, puis pour la cible sélectionnez votre dossier `World of Warcraft/WTF` et nommez le lien `Account`.
 
-![Symlinker](images/symlinker.png)
+[[Images/symlinker.png]]
 
 Quelle que soit la solution que vous choisissez, vous devriez parvenir à avoir un lien symbolique dans votre dossier `World of Warcraft/WTF` qui référence le dossier `Account` dans le dossier Dropbox.
 
-![Le lien symbolique dans votre dossier World of Warcraft/WTF](images/wow_symlink_mac.png)
+[[Images/wow_symlink_mac.png]]
 
 Vos fichiers dans SavedVariables ne sont changés qu'une fois par session : lorsque vous quittez World of Warcraft (c'est pour cette raison que rien n'est sauvegardé lorsque le jeu plante). Ceci signifie que le système de synchronisation de Dropbox devrait fonctionner correctement avec vos fichiers (contrairement à d'autres applications sauvegardant les paramètres instantanément, ce qui peut créer des conflits lorsque Dropbox n'arrive pas à suivre la cadence).
 
@@ -74,11 +74,11 @@ Si vous souhaitez synchroniser vos fichiers entre plusieurs ordinateurs, vous n'
 
 Si vous utilisez Dropbox, vous pouvez accéder à son système de versionnage pour voir les changements dans vos fichiers et les restaurer à un état précédent. Allez sur le site et cherchez le fichier contenant les données d'addon que vous avez perdues. Cliquez droit sur le fichier et sélectionnez l'option **Versions précédentes**.
 
-![Option Versions précédentes](images/dropbox_previous_versions.png)
+[[Images/dropbox_previous_versions.png]]
 
 Dropbox affichera les versions qu'il a conservé. En utilisant la taille indiquée sur la droite de chaque ligne, vous pouvez rapidement repérer si vous avez perdu une grande quantité de données. Sélectionnez le fichier que vous souhaitez restaurer et cliquez sur le bouton Restaurer. Dropbox restaurera ce fichier en interne, puis il sera synchronisé sur votre ordinateur grâce au client Dropbox.
 
-![Restaurez des versions d'un fichiers en utilisant l'historique de versions de Dropbox](images/dropbox_restore_version.png)
+![Restaurez des versions d'un fichiers en utilisant l'historique de versions de [[Images/dropbox_restore_version.png]]
 
 [Dropbox]: http://www.dropbox.com
 [Google Drive]: http://www.google.com/drive/

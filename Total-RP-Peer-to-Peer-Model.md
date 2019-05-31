@@ -6,7 +6,7 @@ It is used for almost every data exchange between TRP3 players.
 
 The **TRP2P** is a ***layered*** model, inspired by the [Open Systems Interconnection model (OSI Model)](http://en.wikipedia.org/wiki/OSI_model) but with only 4 layers. Each layer has its own responsabilities and communicate only with the two adjacent layers.
 
-![Model diagram](images/TRP2P.png)
+[[Images/TRP2P.png]]
 
 ## Layer 3: Structure layer
 
