@@ -36,7 +36,7 @@ Now, we will create a **link** to that folder. Since **Windows Vista**, a termin
 
 To create a symbolic link on Windows, open the Windows command line by typing `Windows+R` and typing `cmd`, then pressing Enter. Then, use the `mklink` command to create a link inside your `World of Warcraft\WTF` folder for your `Account` folder in Dropbox. Here's an example of the command, change the path to the folders accordingly to your installation.
 
-	mklink /J "C:\Users\Ellypse\Dropbox\Account" "S:\World of Warcraft\_retail_\WTF\Account"
+	mklink /J "S:\World of Warcraft\_retail_\WTF\Account" "C:\Users\Ellypse\Dropbox\Account"
 
 A special shortcut will be created in your `World of Warcraft\WTF` folder. The game will follow this link, and will read and save add-ons data inside the Dropbox folder.
 
