@@ -20,4 +20,4 @@ Also please know that **this reporting feature is not intended to report RP prof
 
 ## I am a Blizzard consumer support employee and only learning about all this now. What should I do?
 
-Logged add-ons messages will appear like regular whispers in the tool you usually use to look at chat logs. They are recognizable as they clearly look like add-on data, with some metadata. [Here's an example of such logs](https://www.dropbox.com/s/7z12zdf1g54ksqr/addon_logged.png?raw=1). We tried to limit the amount of metadata to make it easier for you to read the logs, but some amount is required for technical reasons.
+Logged add-ons messages will appear like regular whispers in the tool you usually use to look at chat logs. They are recognizable as they clearly look like add-on data, with some metadata. We tried to limit the amount of metadata to make it easier for you to read the logs, but some amount is required for technical reasons.
