@@ -2,6 +2,7 @@ Welcome to the Total RP 3 help section!
 
 - [[Interesting Links]]
 - Help
+  - [[How to install and update Total RP 3]]
   - [[Known issues and workarounds]]
   - [[Frequently Asked Questions]]
   - [[Troubleshooting Common Issues]]
