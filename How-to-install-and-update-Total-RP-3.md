@@ -10,6 +10,10 @@ Once authenticated, you can access the WoW addons tab in Mods > World of Warcraf
 
 ![The Twitch App mods tab](https://i.imgur.com/b8ZKDwH.png)
 
+**If you have more than one World of Warcraft installed (for instance Retail and Classic), you can select the install folder you want to manage in the top right dropdown.**
+
+![The game path dropdown](https://i.imgur.com/kckUpKt.png)
+
 The App will scan for existing add-ons on your installation. If it finds updates, they will be indicated by an update button. All you have to do is click this button to update the add-on. You can also click "Update All" at the top to update all your out of date addons.
 
 ![Click on an update button to update the addon](https://i.imgur.com/NMZi9uB.png)
