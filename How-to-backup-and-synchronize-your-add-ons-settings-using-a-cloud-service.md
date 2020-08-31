@@ -78,7 +78,7 @@ If you are using Dropbox, you can access its versioning system to see changes on
 
 You will be presented with the versions Dropbox has been keeping. Using the size indicated on the right of each row, you can quickly spot where you've lost a large amount of data. Select the file you want to restore and click on the Restore button. Dropbox will restore the file internally and it will be synced back to your computer by the Dropbox client.
 
-![Restore versions of a file using Dropbox version history][[Images/dropbox_restore_version.png]]
+[[Images/dropbox_restore_version.png]]
 
 [Dropbox]: http://www.dropbox.com
 [Google Drive]: http://www.google.com/drive/
