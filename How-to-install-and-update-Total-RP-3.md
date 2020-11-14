@@ -38,7 +38,7 @@ When launching World of Warcraft, make sure that Total RP 3 and its modules are 
 
 ![The add-ons button](https://i.imgur.com/stsa1Uo.png)
 
-You may have to check the option "Load Out of Date Addons" if a patch for World of Warcraft was recently released and Total RP 3 hasn't been updated yet.
+You may have to check the option "Load Out of Date Addons" if a patch for World of Warcraft was recently released and Total RP 3 hasn't been updated yet, but you may encounter issues caused by patch changes.
 
 ![Make sure that the "Load Out of Date Addons" option is checked](https://i.imgur.com/xa7ZkET.png)
 
