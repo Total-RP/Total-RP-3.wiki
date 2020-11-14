@@ -1,26 +1,20 @@
-Total RP 3 is available for download on [Curseforge](http://curse.totalrp.com). There are two ways to install and update Total RP 3. The first and easy one is to use the Twitch App, a desktop application that will manage your add-ons folder for you. If you don't want to use the Twitch App you can install and update your add-ons manually.
+Total RP 3 is available for download on [Curseforge](http://curse.totalrp.com). There are two ways to install and update Total RP 3. The first and easy one is to use the Curseforge Client, a desktop application that will manage your add-ons folder for you. If you don't want to use the Curseforge Client you can install and update your add-ons manually.
 
-# Using Twitch App
+# Using Curseforge Client
 
-[Curseforge](http://curse.totalrp.com) is one of the main repository of add-ons. They offer a free desktop app they call the Twitch App that you can download on [this page](https://www.twitch.tv/downloads).
+[Curseforge](http://curse.totalrp.com) is one of the main repository of add-ons. They offer a free desktop app they call the Curseforge Client that you can download on [this page](https://curseforge.overwolf.com/).
 
-Using the Twitch App requires a free Twitch/Curseforge account.
-
-Once authenticated, you can access the WoW addons tab in Mods > World of Warcraft.
-
-![The Twitch App mods tab](https://i.imgur.com/b8ZKDwH.png)
+![The Curseforge Client](https://i.imgur.com/8iA7WxX.png)
 
 **If you have more than one World of Warcraft installed (for instance Retail and Classic), you can select the install folder you want to manage in the top right dropdown.**
 
-![The game path dropdown](https://i.imgur.com/kckUpKt.png)
+![The game installation dropdown](https://i.imgur.com/YYy3Hqs.png)
 
-The App will scan for existing add-ons on your installation. If it finds updates, they will be indicated by an update button. All you have to do is click this button to update the add-on. You can also click "Update All" at the top to update all your out of date addons.
+The Client will scan for existing add-ons on your installation. If it finds updates, they will be indicated by an update button. All you have to do is click this button to update the add-on. You can also click "Update All" at the top to update all your out of date addons.
 
-![Click on an update button to update the addon](https://i.imgur.com/NMZi9uB.png)
+Once the Curseforge Client is installed, you can use it to install new add-ons for you, either by browsing the built in repository of add-ons by clicking "Get More Addons".
 
-Once the Twitch App is installed, you can use it to install new add-ons for you, either by browsing the built in repository of add-ons by clicking "Get More Addons".
-
-![Search for Total RP 3 to install it via the Twitch App](https://i.imgur.com/CzQttni.png)
+![Search for Total RP 3 to install it via the Twitch App](https://i.imgur.com/iwul2tN.png)
 
 Or by clicking the "Install" button while browsing on Curseforge website.
 
@@ -30,7 +24,7 @@ Or by clicking the "Install" button while browsing on Curseforge website.
 
 # Manually
 
-If you don't want to use the Twitch App, you can manually download a .zip archive of the latest version of Total RP 3 by clicking on the "Download" button on [Total RP 3's Curseforge page](http://curse.totalrp.com).
+If you don't want to use the Curseforge Client, you can manually download a .zip archive of the latest version of Total RP 3 by clicking on the "Download" button on [Total RP 3's Curseforge page](http://curse.totalrp.com).
 
 ![Download Total RP 3 using the download button](https://i.imgur.com/PyGAhCL.png)
 
