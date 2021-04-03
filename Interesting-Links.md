@@ -1,6 +1,6 @@
 ## Discord
 
-Join use on Discord http://discord.totalrp3.info
+Join us on Discord http://discord.totalrp3.info
 
 ## Twitter accounts
 
