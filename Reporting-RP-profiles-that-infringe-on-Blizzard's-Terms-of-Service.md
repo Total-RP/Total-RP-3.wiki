@@ -4,7 +4,7 @@ Here's what the Code of Conduct says about Communications:
 > When participating in communication of any kind (chat, voice communication, group finder), you are responsible for how you express yourself. You may not use language that could be offensive or vulgar to others.
 > Hate speech and discriminatory language are inappropriate, as is any obscene or disruptive language. Threatening or harassing another player is always unacceptable, regardless of the language used. Violating any of these expectations will result in account restrictions. More serious and repeated violations will result in greater restrictions.
 
-## How do I report a profile that I think is against Blizzard's Terms of Service
+## How do I report a profile that I think is against Blizzard's Terms of Service?
 
 > Note: For reporting doxxing (sharing your private information) you can use this support article specifically https://battle.net/support/help/product/wow/197/1292/solution.
 
@@ -17,6 +17,12 @@ Since this is still fairly new even to Blizzard, you might get an answer from th
 Yes. For higher efficiency, your Blizzard (Battle.net) friends are using a different method that allows data compression, higher bandwidth and is necessary for having cross-server and cross-faction communication, but at the cost of using logged messages. **This means Blizzard's consumer support will NOT be able to see the content of RP profiles of your Battle.net friends.** Choose your friends wisely.
 
 Also please know that **this reporting feature is not intended to report RP profiles that you deem of poor quality**. Wasting Blizzard's consumer support time will not be well received and using this feature for griefing will likely backfire. This feature is intended for reporting content that goes against Blizzard's [Code of Conduct](https://us.battle.net/support/en/article/42673) such as (but not limited to) harassment, doxxing, threats, hate speech, obscene language.
+
+## Will Blizzard act on these reports?
+
+[Yes.](https://eu.forums.blizzard.com/en/wow/t/disgusting-trp/220365/13)
+
+![Response from Blizzard](https://i.imgur.com/n22B6Wq.png)
 
 ## I am a Blizzard consumer support employee and only learning about all this now. What should I do?
 
