@@ -1,4 +1,4 @@
-Welcome to the Total RP 3 help section!
+Welcome to the Total RP 3 wiki!
 
 - [[Interesting Links]]
 - Help
@@ -18,3 +18,9 @@ Welcome to the Total RP 3 help section!
   - [[Roleplay Broadcast Protocol]]
   - [[Mary Sue Protocol]]
 - [[Total RP 3's API documentation]]
+  - [[Profiles API]]
+    - [Profile Structure](profile)
+  - [[Utils API]]
+  - [[Globals API]]
+  - [[Events API]]
+  - [[Slash Command API]]

@@ -6,7 +6,7 @@ local unitRPName = TRP3_API.r.name(unitID);
 
 ## Argument
 
-* `unitID ` [UnitID](http://www.wowwiki.com/API_TYPE_UnitId) : the target to use (`player`, `target`, `pet`, `focus`, etc.)
+* `unitID` [UnitID](http://www.wowwiki.com/API_TYPE_UnitId) : the target to use (`player`, `target`, `pet`, `focus`, etc.)
 
 ## Returns
 * `unitRPName`: the unit RP name, using the first name and last name provided in its profile. Does not include the short title.

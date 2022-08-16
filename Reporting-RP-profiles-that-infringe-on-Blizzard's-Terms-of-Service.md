@@ -10,7 +10,7 @@ Here's what the Code of Conduct says about Communications:
 
 You can open a support ticket with Blizzard here https://battle.net/support/help/product/wow/197/1501/solution. It always helps the people that will deal with your ticket if you have a specific date and time for when you saw this profile. In Total RP 3, you can look at the last time you have seen a profile in the Directory, in the tooltip that appears when you place your cursor over the line of the profile. Clicking on the "Report profile" buttons on the profile view or the target frame (while targeting the character to report) will also indicate that time in the window that appears.
 
-Since this is still fairly new even to Blizzard, you might get an answer from their support that says they do not have access to add-on data: **this is an erroneous answer and is no longer the case**, you can [link them this web page](https://github.com/Ellypse/Total-RP-3/wiki/Reporting-RP-profiles-that-infringe-on-Blizzard's-Terms-of-Service#i-am-a-blizzard-consumer-support-employee-and-only-learning-about-all-this-now-what-should-i-do) in your answer.
+Since this is still fairly new even to Blizzard, you might get an answer from their support that says they do not have access to add-on data: **this is an erroneous answer and is no longer the case**, you can [link them this web page](Reporting-RP-profiles-that-infringe-on-Blizzard's-Terms-of-Service#i-am-a-blizzard-consumer-support-employee-and-only-learning-about-all-this-now-what-should-i-do) in your answer.
 
 ## Are there restrictions on who I can report?
 

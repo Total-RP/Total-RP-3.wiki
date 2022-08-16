@@ -44,7 +44,7 @@ You may have to check the option "Load Out of Date Addons" if a patch for World 
 
 
 
-# External ressources
+# External resources
 
 [FAQ: Installing & Troubleshooting AddOns - Forums - World of Warcraft](http://us.battle.net/wow/en/forum/topic/1536706542)
 

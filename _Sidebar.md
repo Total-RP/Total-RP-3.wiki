@@ -1,14 +1,21 @@
+- [Interesting Links](Interesting-Links)
 - Help
-  - [Frequently Asked Questions](https://github.com/Total-RP/Total-RP-3/wiki/Frequently-Asked-Questions)
-  - [Troubleshooting Common Issues](https://github.com/Total-RP/Total-RP-3/wiki/Troubleshooting-Common-Issues)
-  - [About Private Servers](https://github.com/Total-RP/Total-RP-3/wiki/About-Private-Servers)
-  - [Reporting profiles](https://github.com/Total-RP/Total-RP-3/wiki/Reporting-RP-profiles-that-infringe-on-Blizzard's-Terms-of-Service)
-  - [Importing profiles into Total RP 3](https://github.com/Total-RP/Total-RP-3/wiki/How-to-import-your-existing-RP-profiles-from-another-add-on)
-- [Interesting Links](https://github.com/Total-RP/Total-RP-3/wiki/Interesting-Links)
-- [Chat formatting in Total RP 3](https://github.com/Total-RP/Total-RP-3/wiki/Chat-formatting-in-Total-RP-3)
+  - [Frequently Asked Questions](Frequently-Asked-Questions)
+  - [Troubleshooting Common Issues](Troubleshooting-Common-Issues)
+  - [About Private Servers](About-Private-Servers)
+  - [Reporting profiles](Reporting-RP-profiles-that-infringe-on-Blizzard's-Terms-of-Service)
+  - [Importing profiles into Total RP 3](How-to-import-your-existing-RP-profiles-from-another-add-on)
+- [How to backup and synchronize your addons settings using a cloud service](How-to-backup-and-synchronize-your-add-ons-settings-using-a-cloud-service)
+- [Chat formatting in Total RP 3](Chat-formatting-in-Total-RP-3)
 - Technical Design
-  - [Communication system](https://github.com/Total-RP/Total-RP-3/wiki/Communication-system)
-  - [Total RP Peer to Peer Model](https://github.com/Total-RP/Total-RP-3/wiki/Total-RP-Peer-to-Peer-Model)
-  - [Roleplay Broadcast Protocol](https://github.com/Total-RP/Total-RP-3/wiki/Roleplay-Broadcast-Protocol)
-  - [Mary Sue Protocol](https://github.com/Total-RP/Total-RP-3/wiki/Mary-Sue-Protocol)
+  - [Communication system](Communication-system)
+  - [Total RP Peer to Peer Model](Total-RP-Peer-to-Peer-Model)
+  - [Roleplay Broadcast Protocol](Roleplay-Broadcast-Protocol)
+  - [Mary Sue Protocol](Mary-Sue-Protocol)
 - [[API Documentation|Total RP 3's API documentation]]
+  - [[Profiles API]]
+    - [Profile Structure](profile)
+  - [[Utils API]]
+  - [[Globals API]]
+  - [[Events API]]
+  - [[Slash Command API]]

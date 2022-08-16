@@ -39,13 +39,13 @@ We are currently exploring options to remove the limit on the text fields so you
 
 ## Can I import my profile from another roleplaying add-on into Total RP 3?
 
-Yes. Total RP 3 has an importing feature that allows you to import your previous profiles into Total RP 3 profiles. We have an article on [How to import your existing RP profiles from another add-on](/wiki/how_to/import) on this wiki.
+Yes. Total RP 3 has an importing feature that allows you to import your previous profiles into Total RP 3 profiles. We have an article on [How to import your existing RP profiles from another add-on](How-to-import-your-existing-RP-profiles-from-another-add-on) on this wiki.
 
 [Mary Sue Protocol]: https://moonshyne.org/msp/
 [TRP3E]: http://extended.totalrp3.info/
 
 ## Where are my profiles stored, and how can I back them up?
 
-Your profiles and local registry are stored in saved variables within your World of Warcraft installation folder. Details on accessing these can be found on the [[Where is my information stored?|Saved Variables]] page.
+Your profiles and local registry are stored in saved variables within your World of Warcraft installation folder. Details on accessing these can be found on the [Where is my information stored?](Saved-Variables) page.
 
-Information for backing up these in an automated manner via, for example, a cloud storage service can be found on the [[How to backup and synchronize your add-ons settings using a cloud service]] page.
+Information for backing up these in an automated manner via, for example, a cloud storage service can be found on the [How to backup and synchronize your add-ons settings using a cloud service](How-to-backup-and-synchronize-your-add-ons-settings-using-a-cloud-service) page.
