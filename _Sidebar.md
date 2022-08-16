@@ -1,3 +1,4 @@
+- **[[Home]]**
 - [Interesting Links](Interesting-Links)
 - Help
   - [Frequently Asked Questions](Frequently-Asked-Questions)
