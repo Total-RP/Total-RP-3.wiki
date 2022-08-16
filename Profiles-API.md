@@ -10,7 +10,7 @@ See more about the profile structure [here](profile).
 
 - `profileID`: A unique ID created by TRP3
 - `profileName`: A player-chosen name for the given profile
-- `fieldPath`: Path used to access data within a TRP3 profile, see [profile](profile).
+- `fieldPath`: Path used to access data within a TRP3 profile, see [profile structure](profile).
 
 ## Functions
 
