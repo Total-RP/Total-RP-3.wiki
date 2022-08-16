@@ -25,11 +25,11 @@ local profileCurrently = TRP3.profile.getData(path)
 
 ### API Modules
 
-- [Profile API](TRP3ProfileAPI)
-- [Events API](TRP3EventsAPI)
-- [Globals API](TRP3GlobalsAPI)
-- [Slash API](TRP3SlashAPI)
-- [Utils API](TRP3UtilsAPI)
+- [[Profiles API]]
+- [[Events API]]
+- [[Globals API]]
+- [[Utils API]]
+- [[Slash Command API]]
 
 ### Examples
 
