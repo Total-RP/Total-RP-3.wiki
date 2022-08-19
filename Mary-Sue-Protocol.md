@@ -56,12 +56,12 @@ local valueWithoutColorCodes = valueContainingColorCodes:gsub("|c%x%x%x%x%x%x%x%
 
 [UI escape sequences - WoWWiki - Your guide to the World of Warcraft][escape]
 
-[XRP]: http://www.curse.com/addons/wow/xrp
-[TRP2]: http://www.curse.com/addons/wow/totalrp2
-[FlagRSP MoP]: http://www.curse.com/addons/wow/flagrsp
-[MRP]: http://www.curse.com/addons/wow/my-role-play
-[GnomTEC]: http://www.curse.com/addons/wow/gnomtec_badge
+[XRP]: http://www.curseforge.com/wow/addons/xrp
+[TRP2]: http://www.curseforge.com/wow/addons/totalrp2
+[FlagRSP MoP]: http://www.curseforge.com/wow/addons/flagrsp
+[MRP]: http://www.curseforge.com/wow/addons/my-role-play
+[GnomTEC]: http://www.curseforge.com/wow/addons/gnomtec_badge
 
-[UnitGUID]: http://wow.gamepedia.com/API_UnitGUID
+[UnitGUID]: https://wowpedia.fandom.com/wiki/API_UnitGUID
 [MSP]: https://moonshyne.org/msp/
-[escape]: http://www.wowwiki.com/UI_escape_sequences
+[escape]: https://wowpedia.fandom.com/wiki/UI_escape_sequences
