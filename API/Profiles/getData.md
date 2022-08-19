@@ -1,4 +1,4 @@
-Returns specific data about a TRP profile.
+Returns specific data about the currently active TRP profile.
 
 ```Lua
 TRP3_API.profile.getData(fieldRef, profileRef)
