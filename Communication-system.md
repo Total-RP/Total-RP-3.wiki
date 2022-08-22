@@ -36,8 +36,4 @@ Because the **Mary Sue Protocol** is not an "*extensible*" exchange protocol.
 * Each field must be prefixed with a two-characters long ID: the possibilities are very limited.
 * The public implementation does not work very well when exchanging huge amount of data.
 
-This protocol was created by the creator of **MyRoleplay**, and we can feel the influence from the **MRP** usage in its creation.
-
-The idea of a **common RP protocol** was great, but too bad it was though by one person without further discussion with other RP addon authors.
-
-To be simple: **MSP** is more of a *compatibility protocol for interacting with MRP* than a real *data exchange protocol*.
+While the idea of a **common RP protocol** was great, it was not conceived with the potential for other addons to further add to their profiles, and as such acts more as a *compatibility protocol* than a real *data exchange protocol*.
