@@ -21,7 +21,7 @@ local profileCurrently = TRP3.profile.getData(path)
 
 - `TRP3` - The TRP3 API global accessor assigned to the local variable `TRP3`, usable from any addon running alongside TotalRP3
 - `.profile` - This is the profile module containing profile-related methods[^1]
-- `.getData(path)` - This is the method used to get specific data from the currently active profile, for more information on this method, see [[getData]].
+- `.getData(path, profileRef)` - This is the method used to get specific data from the currently active profile if no `profileRef` is specified. For more information on this method, see [[getData]].
 
 ### API Modules
 
