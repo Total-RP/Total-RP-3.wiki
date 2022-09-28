@@ -37,7 +37,7 @@ These values could be in a different order than seen here.
     - `LI`: Left Icon
     - `RI`: Right Icon
 
-## Accessing Characteristics
+## Accessing Your Characteristics
 
 `path`: "player/characteristics"
 
@@ -47,3 +47,5 @@ local characteristics = TRP3_API.profile.getData("player/characteristics")
 local race = characteristics.RA
 local weight = characteristics.WE
 ```
+
+To access the attributes of a profile other than your currently active profile, see [[getData]].
