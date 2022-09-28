@@ -17,7 +17,7 @@ TRP3 profiles contain various sections. Imagine the list below as the structure 
   - [Character Info](profileCharacter)
   - [About](profileAbout)
   - [Misc](profileMisc)
-- ProfileName: The player set name for the profile
+- ProfileName: The player-set name for the profile
 
 TRP3: Extended Profile Features
 
