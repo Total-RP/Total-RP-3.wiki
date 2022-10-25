@@ -1,5 +1,13 @@
 Please find the answers to the questions we get asked frequently below.
 
+## Where are my profiles stored, and how can I back them up?
+
+Your profiles and local registry are stored in saved variables within your World of Warcraft installation folder. Details on accessing these can be found on the [Where is my information stored?](Saved-Variables) page. 
+
+To back up your own profiles, copy `totalRP3.lua` to another location on your computer. If you want to back up stored profiles from others (i.e. profiles you've viewed), you'll want to also copy `totalRP3_Data.lua`.
+
+Information for backing up these in an automated manner via, for example, a cloud storage service can be found on the [How to backup and synchronize your add-ons settings using a cloud service](How-to-backup-and-synchronize-your-add-ons-settings-using-a-cloud-service) page.
+
 ## The map scanning function doesn't work
 
 Make sure you have joined the `xtensionxtooltip2` channel by going into the Social menu (default keybinding is O), in the Chat tab and check that the channel is listed here. If it isn't there is an issue with your configuration. The game has a limit of 10 chat channels, if you already have 10 channels active, Total RP 3 cannot join `xtensionxtooltip2` and the map feature cannot be used.
@@ -43,9 +51,3 @@ Yes. Total RP 3 has an importing feature that allows you to import your previous
 
 [Mary Sue Protocol]: https://moonshyne.org/msp/
 [TRP3E]: http://extended.totalrp3.info/
-
-## Where are my profiles stored, and how can I back them up?
-
-Your profiles and local registry are stored in saved variables within your World of Warcraft installation folder. Details on accessing these can be found on the [Where is my information stored?](Saved-Variables) page.
-
-Information for backing up these in an automated manner via, for example, a cloud storage service can be found on the [How to backup and synchronize your add-ons settings using a cloud service](How-to-backup-and-synchronize-your-add-ons-settings-using-a-cloud-service) page.
