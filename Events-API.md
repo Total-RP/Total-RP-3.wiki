@@ -1,4 +1,4 @@
-The TRP3 Events API, found [here](https://github.com/Total-RP/Total-RP-3/blob/main/totalRP3/core/impl/events.lua)
+The TRP3 Events API, found [here](https://github.com/Total-RP/Total-RP-3/blob/main/totalRP3/Core/Events.lua)
 
 ## Functions
 
