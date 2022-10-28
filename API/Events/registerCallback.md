@@ -28,5 +28,5 @@ end
 local eventToTrack = "REGISTER_DATA_UPDATED"
 local handlerID = "myHandler"
 
-local callback = eventsAPI.listenToEvent(eventToTrack, helloWorld(), handlerID)
+local callback = eventsAPI.listenToEvent(eventToTrack, helloWorld, handlerID)
 ```
