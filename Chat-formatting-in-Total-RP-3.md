@@ -4,6 +4,31 @@ The default pattern used to detect NPC chats is `|` (this is the [vertical bar](
 
 > **Please note:** The messages sent are not modified (we can't do that for technical reasons). The messages are only formatted once received. This means people who are not using Total RP 3 or Total RP 2 may not view the message formatted as desired. Some other add-ons may implement this feature and be compatible with ours.
 
+# Chat Tokens
+
+You can use a few special tokens to grab the RP name of your target or your focus target for use in the chat or in macros.
+
+`%xt`: Full RP name of your target
+
+`%xf`: Full RP name of your focus target
+
+You can also add `f` or `l` to the end of the above tokens to get the first or last name only.
+
+Here's an example, assuming your target's name is Laure Valianna:
+
+```txt
+Wow, it's the one and only %xt!
+```
+Will fill in your target's full RP name, excluding titles
+> Wow, it's the one and only Laure Valianna!
+
+Now a quick example specifying the first or last name:
+```txt
+You have a cool first name %xtf... and %xtl is a cool last name!
+```
+Will return the following
+> You have a cool first name Laure... and Valianna is a cool last name!
+
 # NPC talk
 
 To send a message as if a NPC said it you must use the NPC chat detection pattern `|` followed by anything you want (the name of the NPC) followed by "says: " and your text.
