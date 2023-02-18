@@ -7,7 +7,7 @@ Add-ons for World of Warcraft can only store information in a specific folder, t
 
 The easiest way to access your World of Warcraft folder, no matter where the game was installed, is to use the option menu on the Battle.net launcher and choose the option “Show in Explorer”.
 
-[[Images/windows_access_wow_folder.png]]
+![image](https://user-images.githubusercontent.com/10636803/219902661-eeacb7f6-6220-49d6-b3be-14b35ede9c4a.png)
 
 An Explorer window will open with the World of Warcraft folder selected. Navigate into this folder, then into the **\_retail_** folder, and then the **WTF** folder. Your Total RP 3 data are contained inside the **SavedVariables** folder, accessible via `WTF\Account\**YOUR_ACCOUNT_NAME**\SavedVariables`.
 
