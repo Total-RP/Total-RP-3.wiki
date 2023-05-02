@@ -2,6 +2,8 @@ Macro conditionals let you define multiple behaviours for an Automation action b
 
 The format of a macro conditional is the following: `[condition] value_if_true; value_if_false`.
 
+A condition can be reversed by adding the `no` prefix. For example, `[nomounted] value_1; value_2` will return value_1 if the character is **NOT** mounted, and value_2 if the character is mounted.
+
 You can put conditions next to each other to indicate all conditions must be true for the first choice. For example, `[condition1][condition2] value_if_true; value_if_false` will return `value_if_true` only if `condition1` AND `condition2` are met.
 
 You can also chain conditions on the second choices. For example, `[condition1] value_1; [condition2]value_2; value_3` will return
@@ -17,13 +19,13 @@ In addition to those conditionals, you can use the following custom Total RP 3 c
 
 - `[afk]`: Checks if the character is AFK
 - `[altform]`: *(Worgen/Evoker only)* Checks if the character is in their **human** form (Example: `[altform] Human Profile; Worgen Profile`)
-- `[character:*CharacterName*]`: Checks if the current character is called CharacterName (in-game name)
+- `[character:...]`: Checks if the current character is called ... (in-game name)
 - `[dnd]`: Checks if the character is DND
 - `[instance]`: Checks if the character is in an instance
-- `[location:*Zone Name*]`: Checks if the zone in the minimap text is Zone Name
-- `[profile:*ProfileName*]`: Checks if the current profile (as it appears in the Profiles list) is called ProfileName
+- `[location:...]`: Checks if the zone in the minimap text is ...
+- `[profile:...]`: Checks if the current profile (as it appears in the Profiles list) is called ...
 - `[pvp]`: Checks if the character has PvP enabled
-- `[realm:*RealmName*]`: Checks if the current character is on the RealmName realm
+- `[realm:...]`: Checks if the current character is on the ... realm
 - `[rpstatus:ic]` or `[ic]`: Checks if the character is In Character
 - `[rpstatus:ooc]` or `[ooc]`: Checks if the character is Out of Character
 - `[warmode]`: Checks if the character has war mode enabled
