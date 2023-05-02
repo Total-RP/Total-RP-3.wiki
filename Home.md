@@ -12,6 +12,7 @@ Welcome to the Total RP 3 wiki!
   - [[Where is my information stored?|Saved Variables]]
 - [[How to backup and synchronize your add-ons settings using a cloud service]]
 - [[Chat formatting in Total RP 3]]
+- [[Macro conditionals for Automation|Macro conditionals]]
 - [[Analytics in Total RP 3]]
 - Technical Design
   - [[Communication system]]
