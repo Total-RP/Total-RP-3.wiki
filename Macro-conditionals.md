@@ -4,7 +4,9 @@ The format of a macro conditional is the following: `[condition] value_if_true; 
 
 A condition can be reversed by adding the `no` prefix. For example, `[nomounted] value_1; value_2` will return value_1 if the character is **NOT** mounted, and value_2 if the character is mounted.
 
-You can put conditions next to each other to indicate all conditions must be true for the first choice. For example, `[condition1][condition2] value_if_true; value_if_false` will return `value_if_true` only if `condition1` AND `condition2` are met.
+You can combine conditions together for logical expressions:
+- `[condition1,condition2] value_if_true; value_if_false` will return `value_if_true` only if `condition1` **AND** `condition2` are met.
+- `[condition1][condition2] value_if_true; value_if_false` will return `value_if_true` if `condition1` **OR** `condition2` is met.
 
 You can also chain conditions on the second choices. For example, `[condition1] value_1; [condition2]value_2; value_3` will return
 - `value_1` if `condition1` is true
