@@ -15,7 +15,7 @@ You can also chain conditions on the second choices. For example, `[condition1] 
 
 ## Available macro conditionals
 
-A list of default macro conditionals is available [on Wowpedia](https://wowpedia.fandom.com/wiki/Macro_conditionals).
+A list of default macro conditionals is available [on the Warcraft Wiki](https://warcraft.wiki.gg/wiki/Macro_conditionals).
 
 In addition to those conditionals, you can use the following custom Total RP 3 conditionals (*Non-English clients can use either the English version or the localized version shown in the addon*):
 
