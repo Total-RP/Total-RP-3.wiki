@@ -14,6 +14,7 @@ These values could be in a different order than seen here.
 - `EC`: Eye Color
 - `EH`: Eye Color Hex Value
 - `RE`: Residence
+- `RC`: Residence Coordinates
 - `BP`: Birthplace
 - `FN`: First Name
 - `LN`: Last Name
