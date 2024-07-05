@@ -24,6 +24,14 @@ These values could be in a different order than seen here.
 - `CL`: Class Text
 - `IC`: Character Icon
 - `WE`: Weight
+- `HE`: Height
+- `RS`: Relationship Status
+  - `0`: Unknown
+  - `1`: Single
+  - `2`: Taken
+  - `3`: Married
+  - `4`: Divorced
+  - `5`: Widowed
 - `PS`: Personality Sliders
   - For Default Sliders
     - `ID`: ID of default slider (confusing)
