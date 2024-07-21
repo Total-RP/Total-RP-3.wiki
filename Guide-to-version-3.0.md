@@ -107,9 +107,6 @@ In addition to changing the tooltip border color, a new line now gets added to t
 |  :----:   |  :----:   |
 | ![image](https://github.com/user-attachments/assets/0c5be981-deac-44ec-85ba-8dec92c6282a) | ![image](https://github.com/user-attachments/assets/80dfec93-19e2-4162-b31d-522f89c78cbf) |
 
-
-
-
 Everything else about relations works just as before, with profiles you have a relation with showing as colored dots on the map scan, as well as them being exempt from the automatic directory purge of profiles you haven't seen in a while.
 
 # Additional Info / Personality Traits
