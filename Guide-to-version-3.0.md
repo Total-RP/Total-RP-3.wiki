@@ -2,6 +2,8 @@ Version 3.0 is the biggest update ever released for Total RP 3 and comes with a 
 
 # Toolbar
 
+2 new buttons were added to the toolbar, while existing buttons received updated icons.
+
 ![image](https://github.com/user-attachments/assets/1030441d-53af-4a14-8ed4-8610a70163ca)
 
 ## New buttons
