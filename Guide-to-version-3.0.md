@@ -89,7 +89,7 @@ This will also be shown at the bottom of the tooltip, alongside refreshed indica
 
 Newcomer and Guide both received new icons.
 
-| **Newcomer** | **Guide** |
+| Newcomer | Guide |
 |  :----:   |  :----:   |
 | ![image](https://github.com/user-attachments/assets/4a634747-4757-456f-89ea-30d5b4412ac7) | ![image](https://github.com/user-attachments/assets/0d316252-7f7c-4dc6-8e47-7396057a08a3) |
 
@@ -103,8 +103,12 @@ Those relations are personal and will not be shared with other players.
 
 In addition to changing the tooltip border color, a new line now gets added to the tooltip below guild information, indicating the relation you have set. It can be disabled, or set to display the relation description instead.
 
-![image](https://github.com/user-attachments/assets/0c5be981-deac-44ec-85ba-8dec92c6282a)
-![image](https://github.com/user-attachments/assets/80dfec93-19e2-4162-b31d-522f89c78cbf)
+| Name only | Full description |
+|  :----:   |  :----:   |
+| ![image](https://github.com/user-attachments/assets/0c5be981-deac-44ec-85ba-8dec92c6282a) | ![image](https://github.com/user-attachments/assets/80dfec93-19e2-4162-b31d-522f89c78cbf) |
+
+
+
 
 Everything else about relations works just as before, with profiles you have a relation with showing as colored dots on the map scan, as well as them being exempt from the automatic directory purge of profiles you haven't seen in a while.
 
@@ -112,7 +116,7 @@ Everything else about relations works just as before, with profiles you have a r
 ![image](https://github.com/user-attachments/assets/7aeeb26d-e858-4e2a-baaa-88b34946c306)
 
 ## Reorder
-Lines in those categories can now be reordered by drag and dropping the reorder button on the left of a line.
+Lines in these categories can now be reordered by drag and dropping the reorder button on the left of a line.
 
 ![image](https://github.com/user-attachments/assets/28d4e30b-f98c-4a80-938d-7112d8f7462d)
 
