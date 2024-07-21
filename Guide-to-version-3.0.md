@@ -34,7 +34,7 @@ Version 3.0 is the biggest update ever released for Total RP 3 and comes with a 
 
 1 new button was added to the target frame, while existing buttons received updated icons.
 
-![image](https://github.com/user-attachments/assets/19ca1dd9-8750-48ce-901b-b57a02df5053)
+![image](https://github.com/user-attachments/assets/dccab6e9-489a-49e9-95e2-2b91b3974a87)
 ![image](https://github.com/user-attachments/assets/eb456d73-751b-4651-9b4d-c2685e333194)
 
 ## New button
