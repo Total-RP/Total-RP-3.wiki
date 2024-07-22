@@ -116,16 +116,12 @@ Everything else about relations works just as before, with profiles you have a r
 ## Reorder
 Lines in these categories can now be reordered by drag and dropping the reorder button on the left of a line.
 
-![image](https://github.com/user-attachments/assets/28d4e30b-f98c-4a80-938d-7112d8f7462d)
+https://github.com/user-attachments/assets/78d4c85b-29cc-4f28-ae6c-734db6c27870
 
 ## New actions
 The delete button was converted into an action button, adding the ability to duplicate a line, as well as converting a preset line into a custom line.
 
-![image](https://github.com/user-attachments/assets/6e6033a6-b87f-4389-9308-e6d863d28def)
-
-![image](https://github.com/user-attachments/assets/c635dee3-daae-4cd9-a683-3a86b6e01ed0)
-
-![image](https://github.com/user-attachments/assets/a7e00f66-0e4d-40be-8f0d-b4b26e03b57d)
+https://github.com/user-attachments/assets/7eedfe67-0a20-43f9-b874-290dc690c894
 
 ## Additional info for tooltip
 Additional info presets that show information on your tooltip are now identified with an icon on the dropdown entry. Be warned that converting them into custom lines will remove them from your tooltip.
