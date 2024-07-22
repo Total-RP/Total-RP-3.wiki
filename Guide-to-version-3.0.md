@@ -9,15 +9,11 @@ Version 3.0 is the biggest update ever released for Total RP 3 and comes with a 
 ![image](https://github.com/user-attachments/assets/1030441d-53af-4a14-8ed4-8610a70163ca)
 
 ## New buttons
-### Main window
-![image](https://github.com/user-attachments/assets/70b956ef-d3fc-4d0a-acd7-8f19d080b2f5)
 
-**[New]** Opens the main Total RP 3 window.
-
-### Currently
-![image](https://github.com/user-attachments/assets/a405c3a1-9b36-4db3-846f-ff79cf20d10a)
-
-**[New]** Opens the "Currently" frame.
+| Main window | Currently |
+|  :----:   |  :----:   |
+| ![image](https://github.com/user-attachments/assets/70b956ef-d3fc-4d0a-acd7-8f19d080b2f5) | ![image](https://github.com/user-attachments/assets/a405c3a1-9b36-4db3-846f-ff79cf20d10a) |
+| Opens the main Total RP 3 window. | Opens the "Currently" frame. |
 
 ## Updated buttons
 
@@ -34,14 +30,15 @@ Version 3.0 is the biggest update ever released for Total RP 3 and comes with a 
 
 1 new button was added to the target frame, while existing buttons received updated icons.
 
-![image](https://github.com/user-attachments/assets/dccab6e9-489a-49e9-95e2-2b91b3974a87)
-![image](https://github.com/user-attachments/assets/eb456d73-751b-4651-9b4d-c2685e333194)
+| Character | Companion |
+|  :----:   |  :----:   |
+| ![image](https://github.com/user-attachments/assets/dccab6e9-489a-49e9-95e2-2b91b3974a87) | ![image](https://github.com/user-attachments/assets/eb456d73-751b-4651-9b4d-c2685e333194) |
 
 ## New button
 ### Companion speech
 ![image](https://wow.zamimg.com/images/wow/icons/large/ability_warrior_commandingshout.jpg)
 
-**[New]** Opens the NPC speech window with your companion's name filled in. Only visible on your own companion target frame.
+Opens the NPC speech window with your companion's name filled in. Only visible on your own companion target frame.
 
 ## Updated buttons
 
@@ -58,7 +55,8 @@ Version 3.0 is the biggest update ever released for Total RP 3 and comes with a 
 | **Notes** | ![image](https://wow.zamimg.com/images/wow/icons/large/inv_misc_scrollunrolled03b.jpg) | ![image](https://wow.zamimg.com/images/wow/icons/large/inv_misc_notescript1e.jpg) |
 | **Mount** | ![image](https://wow.zamimg.com/images/wow/icons/large/ability_mount_charger.jpg) | ![image](https://wow.zamimg.com/images/wow/icons/large/spell_nature_swiftness.jpg) |
 
-Companion and mount icons no longer change based on the profile assigned to them.
+> [!NOTE]  
+> Companion and mount icons no longer change based on the profile assigned to them.
 
 # Dashboard
 ![image](https://github.com/user-attachments/assets/d4d5e034-3d03-4a3c-9b9f-7075cc580c36)
@@ -73,11 +71,11 @@ This will be shown on your profile.
 
 This will also be shown at the bottom of the tooltip, alongside refreshed indicator icons.
 
-| Icon | Meaning |
+| Icon | Meaning | 
 |  :----:   |  :----:   |
 | ![ui-icon-unread](https://github.com/user-attachments/assets/74a1a6bf-e7a4-4f06-9ec8-03a80eeeed19) | Unread changes in About section |
 | ![ui-icon-note](https://github.com/user-attachments/assets/398f172e-d90b-43cf-a8ee-55a5df1407ae) | Existing notes on the character |
-| ![ui-icon-walkup](https://github.com/user-attachments/assets/ae7400cc-9eff-4487-93c5-b52e39db289c) | Walkup friendly |
+| ![ui-icon-walkup](https://github.com/user-attachments/assets/ae7400cc-9eff-4487-93c5-b52e39db289c) | Walkup friendly | 
 
 ![image](https://github.com/user-attachments/assets/7748f613-25ca-4c62-9ba0-30be55c6da98)
 
@@ -85,7 +83,9 @@ This will also be shown at the bottom of the tooltip, alongside refreshed indica
 
 *Renamed from "Roleplay experience".*
 
-**This setting is now account-wide rather than profile-specific.** It must be set again upon update, and can now be seen on your profile.
+> [!IMPORTANT]  
+> **This setting is now account-wide rather than profile-specific.**  
+> It must be set again upon update, and can now be seen on your profile.
 
 Newcomer and Guide both received new icons.
 
@@ -99,7 +99,8 @@ Newcomer and Guide both received new icons.
 
 Relations you can set with another character profile are now fully customizable, letting you modify existing ones as well as create new ones.
 
-Those relations are personal and will not be shared with other players.
+> [!NOTE]
+> Those relations are personal and will not be shared with other players.
 
 In addition to changing the tooltip border color, a new line now gets added to the tooltip below guild information, indicating the relation you have set. It can be disabled, or set to display the relation description instead.
 
