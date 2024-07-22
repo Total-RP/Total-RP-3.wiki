@@ -69,13 +69,15 @@ This will be shown on your profile.
 
 ![image](https://github.com/user-attachments/assets/b4bef1f8-5163-40e1-9392-9693e3c4ef1a)
 
-This will also be shown at the bottom of the tooltip, alongside refreshed indicator icons.
+> [!IMPORTANT]  
+> This will also be shown at the bottom of the tooltip, alongside refreshed indicator icons.
+
 
 | Icon | Meaning | 
 |  :----:   |  :----:   |
 | ![ui-icon-unread](https://github.com/user-attachments/assets/74a1a6bf-e7a4-4f06-9ec8-03a80eeeed19) | Unread changes in About section |
 | ![ui-icon-note](https://github.com/user-attachments/assets/398f172e-d90b-43cf-a8ee-55a5df1407ae) | Existing notes on the character |
-| ![ui-icon-walkup](https://github.com/user-attachments/assets/ae7400cc-9eff-4487-93c5-b52e39db289c) | Walkup friendly | 
+| ![ui-icon-walkup](https://github.com/user-attachments/assets/ae7400cc-9eff-4487-93c5-b52e39db289c) | Walkup friendly |
 
 ![image](https://github.com/user-attachments/assets/7748f613-25ca-4c62-9ba0-30be55c6da98)
 
