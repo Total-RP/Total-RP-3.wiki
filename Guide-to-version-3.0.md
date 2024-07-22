@@ -149,9 +149,9 @@ The following fields were removed:
 
 You can now right-click on icon buttons in the TRP window to copy an icon and paste it on another icon. You can also copy its name if needed.
 
-![image](https://github.com/user-attachments/assets/9759f8a0-5367-476a-8fce-946f75615298)
-![image](https://github.com/user-attachments/assets/f069d3c7-a5cc-4134-a3bb-018ab0d6441a)
-![image](https://github.com/user-attachments/assets/73bb0c31-3799-484d-912a-2944732decc0)
+![image](https://github.com/user-attachments/assets/d4463c34-527a-40c0-9c9c-154f2420b655)
+
+https://github.com/user-attachments/assets/4b94aa0e-cbb7-4ec9-8e54-223ac7b94116
 
 ## Backgrounds browser
 
@@ -163,7 +163,7 @@ A new backgrounds browser has been added to more easily choose a fitting backgro
 
 Tooltips have been improved across the addon to have a more consistent formatting, so you can more easily see what actions are available on a given element.
 
-![image](https://github.com/user-attachments/assets/c85844f7-876d-400e-b6c7-5743de3be2e0)
+![image](https://github.com/user-attachments/assets/7177905c-e765-417b-a9e9-07ac89194f71)
 
 # Settings
 
