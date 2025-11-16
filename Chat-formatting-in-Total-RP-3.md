@@ -12,6 +12,8 @@ You can use a few special tokens to grab the RP name of your target or your focu
 
 `%xf`: Full RP name of your focus target
 
+`%xp`: Full RP name of your character
+
 You can also add `f` or `l` to the end of the above tokens to get the first or last name only.
 
 Here's an example, assuming your target's name is Laure Valianna:
