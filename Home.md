@@ -13,7 +13,6 @@ Welcome to the Total RP 3 wiki!
 - [[How to backup and synchronize your add-ons settings using a cloud service]]
 - [[Chat formatting in Total RP 3]]
 - [[Macro conditionals for Automation|Macro conditionals]]
-- [[Analytics in Total RP 3]]
 - Technical Design
   - [[Communication system]]
   - [[Total RP Peer to Peer Model]]
