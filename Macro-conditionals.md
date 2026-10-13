@@ -34,4 +34,8 @@ In addition to those conditionals, you can use the following custom Total RP 3 c
 - `[realm:...]`: Checks if the current character is on the ... realm
 - `[rpstatus:ic]` or `[ic]`: Checks if the character is In Character
 - `[rpstatus:ooc]` or `[ooc]`: Checks if the character is Out of Character
+- `[time:...]`: Checks the in-game realm time. Options can either be an hour range (18-21 between 18:00 and 20:59) or a token (day, night, morning, afternoon, evening).
+  - Multiple times can be combined by separating them with `/` (for example, `[time:day/21-3]` would activate between 06:00 and 17:59, and 21:00 and 02:59).
 - `[warmode]`: Checks if the character has war mode enabled
+- `[weather:...]`: Checks the zone weather. Options match the transmog weather options (clear, rain, snow, sandstorm).
+  - Multiple weathers can be combined by separating them with `/` (for example, `[weather:rain/snow]` will activate when it's raining or snowing).
