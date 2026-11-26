@@ -14,8 +14,6 @@ Our Twitter accounts:
 
 * [Wiki Errantes](http://es.wiki-errantes.wikia.com/wiki/Wiki_Errantes), wiki for the Spanish roleplaying server Los Errantes (EU).
 * [Myth's excellent guide on Total RP 3](https://docs.google.com/document/d/1wbKF2Eps-aT0KTErG_-_FEwakxicw11t-jrC4fCkIVg)
-* [Looking For Roleplay Podcast - Episode 71 – Behind the Role Play Studio (Part 2)](http://lookingforroleplay.com/2016/07/22/538/), with an interview of Ellypse.
-* [Looking For Roleplay Podcast - Episode 76 – Role Play Addons for Legion and Beyond](http://lookingforroleplay.com/2016/09/20/episode-76-role-play-addons-for-legion-and-beyond/), with Ellypse as a guest host.
 
 ## YouTube videos
 
